@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
-import os
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field, HttpUrl
+from fastapi.responses import FileResponse
+from pydantic import BaseModel, Field
 
 from app import db
 from app.scoring import score_job
@@ -87,3 +88,8 @@ def change_status(job_id: int, payload: StatusIn):
     if not db.update_job_status(job_id, payload.status):
         raise HTTPException(status_code=404, detail="Job not found")
     return {"job_id": job_id, "status": payload.status}
+
+
+@app.get("/", include_in_schema=False)
+def dashboard():
+    return FileResponse(Path(__file__).parent / "static" / "index.html")
