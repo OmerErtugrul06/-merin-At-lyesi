@@ -1,12 +1,12 @@
 # Genişletilmiş kariyer havuzu — 23 Aralık 2026
 
-## Aday profili ve filtreleme yaklaşımı
+## Filtreleme yaklaşımı
 
-Aday: Elektrik-Elektronik Mühendisliği 4. sınıf, not ortalaması 1.55/4.00, İngilizce B1; Altium, Proteus, MATLAB, Mission Planner; ABRA İHA takımında 2+ yıl ve aviyonik sorumluluğu; uçuş kontrol kartı, sensör, güç dağıtımı ve PCB çalışmaları; 2025 sabit kanat ve 2026 İHA yarışmalarında finalistlik.
+Havuzda beceri, proje ve portfolyo odaklı erken kariyer seçenekleri öne alınmıştır. Kişisel aday bilgileri bu depoda tutulmaz; profil yalnızca yerel veritabanına girilir.
 
-**GPA politikası:** Bir ilanda not ortalaması şartı açıkça yazmıyorsa “GPA istemiyor” diye varsayma. Bu havuzda özellikle not ortalaması açıkça belirtilmeyen, beceri/proje/portfolyo odaklı ve erken kariyer seçenekleri öne alınmıştır. 1.55 ortalama bazı kurumsal staj ve aday mühendis programlarında otomatik eleme riski yaratabilir; bu, bütün şirketlerin veya bütün pozisyonların reddedeceği anlamına gelmez. Başvuru ekranında zorunlu GPA alanı veya asgari eşik varsa dürüstçe beyan et.
+Bir ilanda not ortalaması şartı yazmıyorsa “şart yok” diye varsayma; başvuru formundan doğrula.
 
-## A öncelik — GPA eşiği ilan metninde görünmeyen / proje becerisi öne çıkanlar
+## A öncelik — Proje becerisi öne çıkanlar
 
 ### 1. UAV Dynamics — Genel başvuru ve İHA mühendislik ekibi
 - Kariyer: https://uavdynamics.com.tr/kariyer/
@@ -36,8 +36,8 @@ Aday: Elektrik-Elektronik Mühendisliği 4. sınıf, not ortalaması 1.55/4.00, 
 - İlan: https://tr.linkedin.com/jobs/view/elektrik-m%C3%BChendisi-at-ayyaz%C4%B1l%C4%B1m-4495153978
 - Konum: Ankara / Yenimahalle.
 - Alan: Savunma ve araç elektroniği; kablaj, bağlantı sistemleri, kontrol panelleri, teknik çizim, entegrasyon, üretim ve fonksiyonel test.
-- İlan yeni mezun veya 0–2 yıl deneyimli adayları hedefliyor; B1 İngilizce istiyor.
-- Eylem: Doğrudan başvuru için güçlü hedef; ABRA entegrasyon, kart, sensör ve kablolama deneyimini öne çıkar.
+- İlan yeni mezun veya 0–2 yıl deneyimli adayları hedefliyor; B1 İngilizce istiyor (ilan şartı).
+- Eylem: Doğrudan başvuru için güçlü hedef; takım projelerindeki entegrasyon, kart, sensör ve kablolama deneyimini öne çıkar.
 - GPA: İlan metninde asgari GPA şartı görünmüyor.
 
 ### 5. KOLT — Güç Elektroniği Tasarım Mühendisi
@@ -69,7 +69,7 @@ Aday: Elektrik-Elektronik Mühendisliği 4. sınıf, not ortalaması 1.55/4.00, 
 - İlan: https://kariyer.baykartech.com/en/acik-pozisyonlar/detay/2027-yaz-donemi-staj-hafif-platformlar-elektronik-
 - Alan: Devre analizi, elektronik devre ve PCB, itki/güç elektroniği, kablo sistemi ve aviyonik devre tasarımı.
 - İstenenler arasında öğrenci proje takımı, devre çizimi, PCB, DC-DC/AC-DC/DC-AC ve mikroişlemci tabanlı devre bilgisi var.
-- Profil eşleşmesi teknik olarak çok yüksek; ancak kurumun GPA/akademik eleme politikası bu ilan sayfasında açıkça doğrulanamadı.
+- Teknik uyum çok yüksek; akademik şartlar bu ilan sayfasında doğrulanamadı.
 
 ### 9. Baykar — Aviyonik Donanım / elektronik test / gömülü sistem stajları
 - Açık pozisyon listesi: https://kariyer.baykartech.com/tr/open-positions/?page=1&search=avi
@@ -104,16 +104,13 @@ Aday: Elektrik-Elektronik Mühendisliği 4. sınıf, not ortalaması 1.55/4.00, 
 
 Bu şirketler için burada aktif junior ilan doğrulanmadı; liste, düzenli kariyer sayfası kontrolü için aday havuzudur.
 
-## GPA 1.55 ile başvuru stratejisi
+## Başvuru notları
 
-1. Zorunlu GPA eşiği yazmayan ve portfolyo/proje isteyen pozisyonlara öncelik ver.
-2. Not ortalaması zorunlu alan ise doğru bilgiyi gir; asla farklı gösterme.
-3. CV'nin ilk yarısında ABRA aviyonik sorumluluğu, finalistlikler, PCB/Altium, sensör ve güç dağıtımı çalışmalarını somut çıktılarla anlat.
-4. GitHub'da AeroCareer AI projesi, devre/PCB görselleri, blok diyagramlar, test raporları ve teknik dokümanlardan oluşan bir portfolyo hazırla. Gizli takım verilerini veya izinsiz çizimleri paylaşma.
-5. “Mühendis” unvanına ek olarak elektronik test, entegrasyon, üretim mühendisliği, donanım doğrulama, saha destek ve teknik proje asistanı aramalarını da kullan.
-6. Not ortalamasını sorulursa dürüstçe belirt; kısa açıklama olarak son dönemdeki teknik proje/yarışma sorumluluklarını ve gelişim planını anlat.
-7. Başvuru uygunluğunu “GPA açık şart”, “GPA belirtilmemiş”, “mezuniyet şartı”, “tecrübe şartı” olarak ayrı etiketle.
+1. Portfolyo ve proje isteyen pozisyonlara öncelik ver.
+2. Portfolyoda devre/PCB görselleri, blok diyagramlar ve test raporları kullan. Gizli takım verilerini veya izinsiz çizimleri paylaşma.
+3. Elektronik test, entegrasyon, üretim mühendisliği, donanım doğrulama ve saha destek aramalarını da kullan.
+4. İlanları “akademik şart”, “mezuniyet şartı” ve “tecrübe şartı” olarak ayrı etiketle.
 
 ## Kaynak ve güncellik notu
 
-Araştırma tarihi 23 Aralık 2026. İlanlar dinamik olabilir. LinkedIn ve üçüncü taraf ilan sayfalarındaki pozisyonları şirketin resmi kariyer sayfasından tekrar doğrula. GPA'nın yazılmaması, şirketin içeride akademik filtre kullanmadığı anlamına gelmez.
+Araştırma tarihi 23 Aralık 2026. İlanlar dinamik olabilir. LinkedIn ve üçüncü taraf ilan sayfalarındaki pozisyonları şirketin resmi kariyer sayfasından tekrar doğrula.

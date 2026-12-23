@@ -1,25 +1,6 @@
 {
   "checked_at": "2026-12-23",
-  "candidate_constraints": {
-    "gpa_4_scale": 1.55,
-    "degree": "Electrical and Electronics Engineering, final year",
-    "english": "B1",
-    "skills": [
-      "Altium",
-      "Proteus",
-      "MATLAB",
-      "Mission Planner",
-      "PCB design",
-      "sensors",
-      "power distribution"
-    ],
-    "experience": [
-      "ABRA UAV team avionics responsibility",
-      "2025 fixed-wing UAV competition finalist",
-      "2026 UAV competition finalist"
-    ]
-  },
-  "policy": "No minimum GPA mentioned is not a guarantee that an employer has no internal GPA filter. Verify each live application form and disclose GPA accurately.",
+  "policy": "Requirements not mentioned in a listing are not guaranteed to be absent. Verify each live application form.",
   "opportunities": [
     {
       "company": "UAV Dynamics",
