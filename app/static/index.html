@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AeroCareer AI</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#263650;--text:#edf3fb;--muted:#9aabc1;--accent:#f0a34a;--green:#70c6a0}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#182a43,var(--bg) 58%);color:var(--text);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
+    header{max-width:1100px;margin:auto;padding:34px 22px 18px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{font-size:23px;font-weight:800;letter-spacing:.2px}.brand span{color:var(--accent)}.sub{color:var(--muted);margin-top:4px}
+    main{max-width:1100px;margin:auto;padding:12px 22px 50px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    section{background:#111d2fdd;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 14px 38px #0002}
+    h2{font-size:17px;margin:0 0 16px}.wide{grid-column:1/-1}.stats{display:flex;gap:10px;flex-wrap:wrap}
+    .stat{background:#0b1525;border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px}.stat b{display:block;font-size:24px;color:var(--accent)}
+    label{display:block;color:var(--muted);font-size:13px;margin:12px 0 5px}input,textarea,select{width:100%;background:#0a1423;border:1px solid var(--line);border-radius:9px;color:var(--text);padding:11px;font:inherit}
+    textarea{min-height:80px;resize:vertical}button{border:0;border-radius:9px;background:var(--accent);color:#17120b;font-weight:750;padding:11px 16px;cursor:pointer;margin-top:13px}button:hover{filter:brightness(1.08)}
+    .job{border-top:1px solid var(--line);padding:14px 0}.job:first-child{border-top:0}.job strong{font-size:16px}.muted{color:var(--muted);font-size:13px}.pill{display:inline-block;border:1px solid #34516e;border-radius:30px;padding:3px 9px;color:var(--green);font-size:12px;margin:6px 5px 0 0}
+    #notice{color:var(--green);min-height:22px;margin-top:8px}.empty{color:var(--muted);padding:12px 0}@media(max-width:720px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}header{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header><div><div class="brand">AERO<span>CAREER</span> AI</div><div class="sub">Havacılık · İHA · Aviyonik · Savunma</div></div><div class="muted">Kişisel kariyer çalışma alanı</div></header>
+<main>
+  <section class="wide"><h2>Genel görünüm</h2><div class="stats"><div class="stat"><b id="count">0</b><span class="muted">Kayıtlı ilan</span></div><div class="stat"><b id="applied">0</b><span class="muted">Başvuru yapıldı</span></div><div class="stat"><b id="interview">0</b><span class="muted">Mülakat</span></div></div><div id="notice" role="status"></div></section>
+  <div class="grid" style="margin-top:18px">
+    <section><h2>Aday profilin</h2><form id="profileForm">
+      <label>Ad soyad</label><input id="name" placeholder="Ad Soyad">
+      <label>Eğitim</label><input id="education" placeholder="Elektrik-Elektronik Mühendisliği">
+      <label>Teknik yetkinlikler (virgülle ayır)</label><textarea id="skills" placeholder="Altium, MATLAB, PCB tasarımı"></textarea>
+      <label>İlgi alanları</label><input id="interests" placeholder="İHA, aviyonik, havacılık">
+      <label>Hedef pozisyonlar</label><input id="roles" placeholder="Aviyonik Mühendisi, Elektronik Tasarım">
+      <button type="submit">Profili kaydet</button>
+    </form></section>
+    <section><h2>Yeni iş fırsatı ekle</h2><form id="jobForm">
+      <label>Şirket</label><input id="company" required placeholder="Şirket adı">
+      <label>Pozisyon</label><input id="title" required placeholder="Aviyonik / Elektronik Mühendisi">
+      <label>Konum</label><input id="location" placeholder="Ankara / İstanbul / Eskişehir">
+      <label>İlan bağlantısı</label><input id="url" type="url" placeholder="https://...">
+      <label>Açıklama ve gereksinimler</label><textarea id="description" placeholder="İlan metnini buraya ekle"></textarea>
+      <button type="submit">İlanı kaydet</button>
+    </form></section>
+    <section class="wide"><h2>İlan havuzu</h2><div id="jobs" class="empty">İlanlar yükleniyor...</div></section>
+  </div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const split=id=>$(id).value.split(",").map(x=>x.trim()).filter(Boolean);
+function notify(message){$("notice").textContent=message;setTimeout(()=>$("notice").textContent="",3500)}
+async function api(path,options={}){const response=await fetch(path,{...options,headers:{"Content-Type":"application/json",...(options.headers||{})}});if(!response.ok)throw new Error((await response.json()).detail||"İşlem başarısız");return response.status===204?null:response.json()}
+async function load(){
+ try{
+  const [profile,jobs]=await Promise.all([api("/profile"),api("/jobs")]);
+  if(profile){$("name").value=profile.full_name||"";$("education").value=profile.education||"";$("skills").value=(profile.skills||[]).join(", ");$("interests").value=(profile.interests||[]).join(", ");$("roles").value=(profile.preferred_roles||[]).join(", ")}
+  $("count").textContent=jobs.length;$("applied").textContent=jobs.filter(j=>j.status==="applied").length;$("interview").textContent=jobs.filter(j=>j.status==="interview").length;
+  $("jobs").innerHTML=jobs.length?jobs.map(j=>'<article class="job"><strong>'+escapeHtml(j.title)+'</strong><div>'+escapeHtml(j.company)+' · '+escapeHtml(j.location||"Konum belirtilmedi")+'</div><div class="muted">'+escapeHtml(j.status)+' · '+escapeHtml(j.created_at)+'</div><div><span class="pill" data-score="'+j.id+'">Eşleşme hesaplanıyor</span></div><label>Başvuru durumu</label><select data-status="'+j.id+'"><option value="saved">Kaydedildi</option><option value="reviewing">İnceleniyor</option><option value="applied">Başvuruldu</option><option value="interview">Mülakat</option><option value="rejected">Olumsuz</option><option value="offer">Teklif</option><option value="withdrawn">Vazgeçildi</option></select>'+(j.source_url?'<p><a target="_blank" rel="noopener" href="'+escapeAttr(j.source_url)+'">İlanı aç ↗</a></p>':"")+'</article>').join(""):'<p class="empty">Henüz ilan eklemedin. İlk fırsatını sağdaki formdan kaydedebilirsin.</p>';
+  jobs.forEach(async j=>{const select=document.querySelector('[data-status="'+j.id+'"]');if(select){select.value=j.status;select.addEventListener("change",async()=>{try{await api("/jobs/"+j.id+"/status",{method:"PATCH",body:JSON.stringify({status:select.value})});notify("Başvuru durumu güncellendi.");load()}catch(e){notify(e.message)}})}try{const match=await api("/jobs/"+j.id+"/match");const tag=document.querySelector('[data-score="'+j.id+'"]');if(tag)tag.textContent="Eşleşme: %"+match.score}catch{}});
+ }catch(e){$("jobs").textContent="Veriler yüklenemedi: "+e.message}
+}
+function escapeHtml(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function escapeAttr(v){return escapeHtml(v)}
+$("profileForm").addEventListener("submit",async e=>{e.preventDefault();try{await api("/profile",{method:"PUT",body:JSON.stringify({full_name:$("name").value,education:$("education").value,skills:split("skills"),interests:split("interests"),preferred_roles:split("roles")})});notify("Profil kaydedildi.")}catch(err){notify(err.message)}});
+$("jobForm").addEventListener("submit",async e=>{e.preventDefault();try{await api("/jobs",{method:"POST",body:JSON.stringify({company:$("company").value,title:$("title").value,location:$("location").value,source_url:$("url").value,description:$("description").value})});e.target.reset();notify("İlan eklendi.");load()}catch(err){notify(err.message)}});
+load();
+</script>
+</body></html>
