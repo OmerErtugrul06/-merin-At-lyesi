@@ -1,0 +1,119 @@
+{
+  "checked_at": "2026-12-23",
+  "candidate_constraints": {
+    "gpa_4_scale": 1.55,
+    "degree": "Electrical and Electronics Engineering, final year",
+    "english": "B1",
+    "skills": [
+      "Altium",
+      "Proteus",
+      "MATLAB",
+      "Mission Planner",
+      "PCB design",
+      "sensors",
+      "power distribution"
+    ],
+    "experience": [
+      "ABRA UAV team avionics responsibility",
+      "2025 fixed-wing UAV competition finalist",
+      "2026 UAV competition finalist"
+    ]
+  },
+  "policy": "No minimum GPA mentioned is not a guarantee that an employer has no internal GPA filter. Verify each live application form and disclose GPA accurately.",
+  "opportunities": [
+    {
+      "company": "UAV Dynamics",
+      "title": "General application / UAV engineering team",
+      "url": "https://uavdynamics.com.tr/kariyer/",
+      "fit": "high_via_general_application",
+      "gpa": "not_stated",
+      "notes": "UAV electronics, integration, prototyping and field tests; expert hardware role currently senior, but company accepts CVs without matching vacancy."
+    },
+    {
+      "company": "Shark Aviation",
+      "title": "Full-time / internship general application",
+      "url": "https://sharkaviation.com.tr/career",
+      "fit": "high",
+      "gpa": "not_stated",
+      "notes": "UAV platforms, flight electronics, integration and field tests; both full-time and internship applications."
+    },
+    {
+      "company": "Enetki Savunma",
+      "title": "Internship / general application",
+      "url": "https://enetki.com/kariyer",
+      "fit": "high_via_general_application",
+      "gpa": "not_stated",
+      "notes": "UAV, electronics, prototyping, test and verification; active experienced electronics role is not junior."
+    },
+    {
+      "company": "AYYAZILIM",
+      "title": "Electrical-Electronics Engineer (new graduate / 0-2 years)",
+      "url": "https://tr.linkedin.com/jobs/view/elektrik-m%C3%BChendisi-at-ayyaz%C4%B1l%C4%B1m-4495153978",
+      "fit": "high",
+      "gpa": "not_stated",
+      "notes": "Vehicle electronics, wiring, integration, production and functional test; B1 English."
+    },
+    {
+      "company": "KOLT",
+      "title": "Power Electronics Design Engineer",
+      "url": "https://www.kolt.com.tr/apply-now/",
+      "fit": "medium_after_graduation",
+      "gpa": "not_stated",
+      "notes": "AC/DC, DC/DC, PCB, simulation and lab test; bachelor degree required."
+    },
+    {
+      "company": "BTK Savunma",
+      "title": "Candidate Engineer Program",
+      "url": "https://www.btksavunma.com/kariyer/aday-muhendis-programi",
+      "fit": "high_if_reopened",
+      "gpa": "not_stated",
+      "deadline": "2026-07-10",
+      "notes": "UAV prototype, integration and test; final-year or graduate; this cycle's deadline has passed."
+    },
+    {
+      "company": "Baykar",
+      "title": "2027 summer avionics production and test / SMT internships",
+      "url": "https://kariyer.baykartech.com/tr/open-positions/?page=1&search=avi",
+      "fit": "medium_high",
+      "gpa": "not_confirmed",
+      "notes": "Current listings include engineering and technician/technician internship tracks; verify exact education requirements."
+    },
+    {
+      "company": "Baykar",
+      "title": "2027 Summer Internship — Light Platforms Electronic System Development",
+      "url": "https://kariyer.baykartech.com/en/acik-pozisyonlar/detay/2027-yaz-donemi-staj-hafif-platformlar-elektronik-",
+      "fit": "very_high_technical",
+      "gpa": "not_confirmed",
+      "notes": "Circuit analysis, PCB, power electronics, wiring and avionics circuits; project team experience relevant."
+    },
+    {
+      "company": "KOLT",
+      "title": "Electronics QC / Rework / Test Technician",
+      "url": "https://www.kolt.com.tr/apply-now/",
+      "fit": "low_to_medium",
+      "gpa": "not_stated",
+      "notes": "Some roles require vocational/associate degree and 2+ years hands-on experience."
+    },
+    {
+      "company": "Baykar",
+      "title": "Avionics Production Development / Test Engineer",
+      "url": "https://kariyer.baykartech.com/tr/acik-pozisyonlar/detay/aviyonik-uretim-gelistirme-test-muhendisi",
+      "fit": "low_now",
+      "gpa": "not_stated",
+      "notes": "Requires graduate degree and at least 3 years electronics manufacturing experience."
+    }
+  ],
+  "watchlist": [
+    "SDT Uzay ve Savunma",
+    "Altınay Savunma",
+    "Titra Teknoloji",
+    "STM",
+    "Alp Aviation",
+    "Elektroland Defence",
+    "UAVERA",
+    "MilSOFT",
+    "Pavo",
+    "Karel"
+  ],
+  "watchlist_note": "Company watchlist only; no active junior vacancy verified in this research snapshot."
+}
