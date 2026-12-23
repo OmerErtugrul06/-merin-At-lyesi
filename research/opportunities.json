@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-12-23",
+  "disclaimer": "Research snapshot only. Availability and deadlines must be verified on the official application page before applying.",
+  "opportunities": [
+    {
+      "company": "Baykar",
+      "title": "2027 Yaz Dönemi Staj — Aviyonik Sistemleri Geliştirme",
+      "url": "https://kariyer.baykartech.com/tr/acik-pozisyonlar/detay/2027-yaz-donemi-staj-aviyonik-sistemleri-gelistirm",
+      "category": "internship",
+      "fit": "very_high",
+      "eligibility": "Electrical, electrical-electronics, electronics, electronics-communications or mechatronics students or recent graduates",
+      "skills": [
+        "avionics",
+        "flight_control_computers",
+        "sensor_electronics",
+        "hardware_design",
+        "testing",
+        "analysis",
+        "communications_architecture",
+        "grounding"
+      ],
+      "deadline": null,
+      "availability": "listing_page_accessible_deadline_unverified"
+    },
+    {
+      "company": "Baykar",
+      "title": "2027 Yaz Dönemi Staj — Elektronik Sistem Geliştirme Ar-Ge",
+      "url": "https://kariyer.baykartech.com/tr/acik-pozisyonlar/detay/2027-yaz-donemi-staj-elektronik-sistem-gelistirme-",
+      "category": "internship",
+      "fit": "very_high",
+      "eligibility": "Relevant engineering students or graduates",
+      "skills": [
+        "UAV",
+        "avionics",
+        "power_systems",
+        "communications",
+        "wiring",
+        "integration",
+        "RF",
+        "testing"
+      ],
+      "deadline": null,
+      "availability": "listing_page_accessible_deadline_unverified"
+    },
+    {
+      "company": "ASELSAN",
+      "title": "a Yetenek 4",
+      "url": "https://www.aselsan.com/tr/ayetenek4",
+      "category": "early_career_program",
+      "fit": "very_high",
+      "eligibility": "Final-year students in listed engineering programs including Electrical-Electronics Engineering",
+      "skills": [
+        "engineering_development",
+        "defense_industry",
+        "technical_training"
+      ],
+      "duration": "approximately_8_months",
+      "deadline": null,
+      "availability": "program_page_live_application_window_unverified"
+    },
+    {
+      "company": "TUSAŞ",
+      "title": "SKY Discover",
+      "url": "https://kariyer.tusas.com/sky",
+      "category": "internship",
+      "fit": "high",
+      "eligibility": "3rd or 4th year engineering students completing compulsory internship",
+      "skills": [
+        "aerospace",
+        "electrical_electronics",
+        "engineering_internship"
+      ],
+      "next_application_window": "2027-03",
+      "availability": "upcoming"
+    },
+    {
+      "company": "TUSAŞ",
+      "title": "SKY Experience",
+      "url": "https://kariyer.tusas.com/sky",
+      "category": "candidate_engineer_program",
+      "fit": "high",
+      "eligibility": "3rd or 4th year students in listed engineering disciplines",
+      "skills": [
+        "aerospace",
+        "avionics_adjacent",
+        "engineering_practice"
+      ],
+      "duration": "6_months",
+      "next_application_window": "2027-09",
+      "availability": "upcoming"
+    },
+    {
+      "company": "TEI",
+      "title": "Gücün Kaynağında Kariyer",
+      "url": "https://kariyer.eskisehir.edu.tr/tr/Duyuru/Detay/tei-gucun-kaynaginda-kariyer-uzun-donem-staj-programi",
+      "category": "long_term_internship",
+      "fit": "high",
+      "eligibility": "4th year students including Electrical-Electronics/Communications",
+      "skills": [
+        "R&D",
+        "manufacturing",
+        "quality"
+      ],
+      "deadline": "2026-10-14",
+      "availability": "likely_closed"
+    },
+    {
+      "company": "TEI",
+      "title": "Altium PCB Schematic/Layout Engineer",
+      "url": "https://tr.linkedin.com/jobs/view/altium-kullanarak-bask%C4%B1-devre-kart%C4%B1-schematic-ve-layout-m%C3%BChendisi-at-te%C4%B1-tusa%C5%9F-engine-%C4%B1ndustries-%C4%B1nc-4492174401",
+      "category": "experienced_full_time",
+      "fit": "low_now",
+      "eligibility": "Graduate; preferably 5+ years of PCB design experience",
+      "skills": [
+        "Altium",
+        "schematic_design",
+        "PCB_layout",
+        "Gerber",
+        "BOM"
+      ],
+      "deadline": null,
+      "availability": "listing_found_experience_requirement_high"
+    }
+  ]
+}
